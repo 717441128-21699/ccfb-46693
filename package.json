@@ -1,0 +1,21 @@
+{
+  "name": "glaze-studio",
+  "version": "0.1.0",
+  "description": "陶艺工作室调釉助手：原料库、塞格式配方计算、试烧记录、称重单打印",
+  "main": "dist/main/main.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node scripts/build-renderer.js",
+    "start": "npm run build && electron .",
+    "test": "tsc -p tsconfig.test.json && node dist-test/test/sanity.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "electron": "^33.2.0",
+    "esbuild": "^0.24.0",
+    "typescript": "^5.6.3"
+  },
+  "allowScripts": {
+    "electron@33.4.11": true,
+    "esbuild@0.24.2": true
+  }
+}

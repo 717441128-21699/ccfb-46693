@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'">
+<title>陶艺调釉助手</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>陶艺调釉助手</h1>
+  <nav id="tabs">
+    <button data-tab="materials">原料库</button>
+    <button data-tab="recipes" class="active">配方计算</button>
+    <button data-tab="firings">试烧记录</button>
+    <button data-tab="slip">称重单</button>
+  </nav>
+  <span id="save-status"></span>
+</header>
+<main>
+  <section id="tab-materials" class="tab hidden"></section>
+  <section id="tab-recipes" class="tab"></section>
+  <section id="tab-firings" class="tab hidden"></section>
+  <section id="tab-slip" class="tab hidden"></section>
+</main>
+<div id="print-area"></div>
+<script src="renderer.js"></script>
+</body>
+</html>
