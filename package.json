@@ -1,0 +1,23 @@
+{
+  "name": "glaze-studio",
+  "productName": "GlazeStudio",
+  "version": "1.0.0",
+  "description": "陶艺调釉桌面工作站：原料库、塞格尔配方计算、反算配比、换料保持化学式、试烧记录与配料称重单打印",
+  "main": "dist/main/main.cjs",
+  "author": "陶艺工作室",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "selftest": "node dist/selftest.cjs",
+    "start": "npm run build && electron .",
+    "smoke": "npm run build && electron . --smoke"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "electron": "45.6.1",
+    "esbuild": "0.28.2",
+    "typescript": "~5.9.0"
+  }
+}

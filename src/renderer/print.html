@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>配料称重单 · 打印</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="print-page">
+  <div class="print-toolbar no-print">
+    <span style="font-weight:800;font-size:15px">🖨️ 配料称重单</span>
+    <span class="small" style="color:#c9bca4">A4 预览 · 着色剂按外加百分比另算</span>
+    <div class="spacer"></div>
+    <button class="btn sm" id="btn-pdf" style="background:#fff">⬇ 导出 PDF</button>
+    <button class="btn sm primary" id="btn-print">🖨️ 打印 / 另存为 PDF</button>
+    <button class="btn sm ghost" id="btn-close" style="color:#f3ead9;border-color:rgba(255,255,255,.25)">关闭窗口</button>
+  </div>
+  <div class="print-area" id="print-area">
+    <div class="sheet" id="sheet"></div>
+  </div>
+  <script src="print.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>原料库 · 化学成分管理</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">🧱</span>
+      <div>原料库<small>MATERIAL LIBRARY · 化学成分</small></div>
+    </div>
+    <nav class="nav-tabs">
+      <button class="nav-tab" data-open-window="formula"><span class="ico">⚗️</span>配方计算</button>
+      <button class="nav-tab active" data-open-window="materials"><span class="ico">🧱</span>原料库</button>
+      <button class="nav-tab" data-open-window="firings"><span class="ico">🔥</span>试烧记录</button>
+    </nav>
+    <div class="spacer"></div>
+    <div class="top-actions">
+      <button class="top-btn" id="btn-export">⬇ 导出备份</button>
+      <button class="top-btn primary" id="btn-add-material">＋ 新增原料</button>
+    </div>
+  </header>
+
+  <div class="page materials-layout">
+    <div class="mat-toolbar">
+      <div class="search-box" style="width:240px">
+        <input class="input" id="mat-search" placeholder="搜索原料名 / 别名 / 成分…">
+      </div>
+      <div class="row wrap" id="category-chips" style="gap:6px"></div>
+      <div class="spacer"></div>
+      <span class="small muted" id="mat-count"></span>
+    </div>
+    <div class="mat-table-wrap scroll" id="mat-table-wrap"></div>
+  </div>
+
+  <script src="materials.js"></script>
+</body>
+</html>

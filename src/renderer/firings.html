@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>试烧记录 · 每窑结果归档</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">🔥</span>
+      <div>试烧记录<small>FIRING LOG · 结果挂在配方之下</small></div>
+    </div>
+    <nav class="nav-tabs">
+      <button class="nav-tab" data-open-window="formula"><span class="ico">⚗️</span>配方计算</button>
+      <button class="nav-tab" data-open-window="materials"><span class="ico">🧱</span>原料库</button>
+      <button class="nav-tab active" data-open-window="firings"><span class="ico">🔥</span>试烧记录</button>
+    </nav>
+    <div class="spacer"></div>
+    <div class="top-actions">
+      <button class="top-btn" id="btn-goto-formula">⚗️ 去改配方</button>
+    </div>
+  </header>
+
+  <div class="page">
+    <div class="firing-layout">
+      <aside class="firing-formula-pane">
+        <div style="padding:12px 12px 6px;flex:none">
+          <div class="search-box">
+            <input class="input" id="firing-search" placeholder="搜索配方…">
+          </div>
+        </div>
+        <div class="firing-formula-list" id="firing-formula-list"></div>
+      </aside>
+      <section class="records-pane scroll" id="records-pane"></section>
+    </div>
+  </div>
+
+  <script src="firings.js"></script>
+</body>
+</html>

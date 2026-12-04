@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>调釉配方计算 · 泥火陶艺工作站</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">🏺</span>
+      <div>调釉工作站<small>GLAZE STUDIO · 塞格尔配方计算</small></div>
+    </div>
+    <nav class="nav-tabs">
+      <button class="nav-tab active" data-open-window="formula"><span class="ico">⚗️</span>配方计算</button>
+      <button class="nav-tab" data-open-window="materials"><span class="ico">🧱</span>原料库</button>
+      <button class="nav-tab" data-open-window="firings"><span class="ico">🔥</span>试烧记录</button>
+    </nav>
+    <div class="spacer"></div>
+    <div class="top-actions">
+      <button class="top-btn" id="btn-settings">⚙️ 工作室设置</button>
+      <button class="top-btn" id="btn-data-folder">📁 数据目录</button>
+      <button class="top-btn primary" id="btn-new">＋ 新建配方</button>
+    </div>
+  </header>
+
+  <div class="page">
+    <div class="workspace">
+      <aside class="formula-sidebar">
+        <div class="sidebar-head">
+          <div class="search-box">
+            <input class="input" id="formula-search" placeholder="搜索配方名称 / 编号 / 釉系…">
+          </div>
+        </div>
+        <div class="formula-list" id="formula-list"></div>
+        <div style="padding:10px 12px;border-top:1px solid var(--line)" class="no-print">
+          <button class="btn" style="width:100%" id="btn-backup">💾 备份 / 导入 / 恢复种子</button>
+        </div>
+      </aside>
+
+      <main class="formula-main" id="formula-main">
+        <div class="empty-state">
+          <span class="e-ico">⚗️</span>
+          <h3>从左侧选择一个配方,或新建配方</h3>
+          <p>输入原料百分比后,这里会实时换算塞格尔式、判定铝硅范围、估算膨胀系数。</p>
+          <button class="btn primary" id="btn-empty-new">＋ 新建配方</button>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="formula.js"></script>
+</body>
+</html>
